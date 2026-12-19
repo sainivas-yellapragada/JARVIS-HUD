@@ -22,3 +22,6 @@ packages = ["jarvis_monitor"]
 
 [tool.setuptools.package-data]
 jarvis_monitor = ["static/*"]
+
+[tool.vercel]
+entrypoint = "jarvis_monitor.server:app"
