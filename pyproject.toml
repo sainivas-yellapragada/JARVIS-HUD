@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-monitor"
+version = "0.1.0"
+description = "Holo-orb Linux system monitor (web + native window)"
+requires-python = ">=3.10"
+dependencies = ["fastapi", "uvicorn[standard]", "psutil"]
+
+[project.optional-dependencies]
+gpu = ["nvidia-ml-py"]
+native = ["pywebview"]
+
+[project.scripts]
+jarvis-monitor = "jarvis_monitor.app:main"
+jarvis-monitor-web = "jarvis_monitor.server:main"
+
+[tool.setuptools]
+packages = ["jarvis_monitor"]
+
+[tool.setuptools.package-data]
+jarvis_monitor = ["static/*"]

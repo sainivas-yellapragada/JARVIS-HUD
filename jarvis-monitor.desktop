@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=J.A.R.V.I.S. Monitor
+Comment=Holo-orb system monitor
+Exec=jarvis-monitor
+Icon=utilities-system-monitor
+Categories=System;Monitor;
+Terminal=false
